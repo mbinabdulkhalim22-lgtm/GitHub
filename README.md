@@ -19,3 +19,11 @@ task-cli list
 task-cli list done
 task-cli list todo
 task-cli list in-progress
+# https://api.github.com/users/<username>/events
+# Example: https://api.github.com/users/kamranahmedse/events
+https://api.github.com/users/Output:
+- Pushed 3 commits to kamranahmedse/developer-roadmap
+- Opened a new issue in kamranahmedse/developer-roadmap
+- Starred kamranahmedse/developer-roadmap
+- ...
+
