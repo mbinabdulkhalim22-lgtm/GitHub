@@ -4,3 +4,8 @@ POST /register
   "email": "john@doe.com",
   "password": "password"
 }
+POST /login
+{
+  "email": "john@doe.com",
+  "password": "password"
+}
