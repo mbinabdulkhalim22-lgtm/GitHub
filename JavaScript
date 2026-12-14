@@ -14,4 +14,9 @@ POST /todos
   "title": "Buy groceries",
   "description": "Buy milk, eggs, and bread"
 }
+PUT /todos/1
+{
+  "title": "Buy groceries",
+  "description": "Buy milk, eggs, bread, and cheese"
+}
 
