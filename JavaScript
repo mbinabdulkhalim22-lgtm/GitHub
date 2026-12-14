@@ -9,3 +9,9 @@ POST /login
   "email": "john@doe.com",
   "password": "password"
 }
+POST /todos
+{
+  "title": "Buy groceries",
+  "description": "Buy milk, eggs, and bread"
+}
+
