@@ -1,3 +1,4 @@
+https://roadmap.sh/projects/personal-blog
 https://roadmap.sh/full-stack
 https://roadmap.sh/projects/unit-converter
 https://roadmap.sh/projects/number-guessing-game
